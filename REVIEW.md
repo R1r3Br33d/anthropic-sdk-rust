@@ -2,7 +2,8 @@
 
 ## Report these as Important, as well as functional bugs
 
-- A violation of this repository's `CLAUDE.md`. Quote the rule
+- A violation of this repository's `CLAUDE.md`, or of the rules in `.claude/rules/`
+  and `.claude/skills/pull-request/SKILL.md`. Quote the rule
 - A new public name, parameter or option that the PR description does not list
 - A new hand-written public name, parameter or option with a word in the wrong
   case, unless it overrides or implements an existing one, or is the same option
@@ -56,7 +57,8 @@ the file belongs in the generator.
 - A public struct or enum that cannot gain a field or a variant
 - An option passed by position, or a trait method or closure for callers to write
   that has no request or context type to grow in
-- A type of another crate in the public API that `CLAUDE.md` does not name and
+- A type of another crate in the public API that
+  `.claude/skills/pull-request/SKILL.md` does not name and
   that is not behind a Cargo feature
 - A future or stream that is not `Send`, or a lock held across an `.await`
 - Blocking work, `std::time::Instant` or `tokio::time` where the client's timer
